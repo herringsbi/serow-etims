@@ -1,0 +1,1776 @@
+
+[
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "AFGHANISTAN",
+            "currency_name": "Afghan afghani",
+            "currency_code": "AFN",
+            "id": "e8233be57e954de89fea638180f765b8"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "ALBANIA",
+            "currency_name": "Albanian lek",
+            "currency_code": "ALL",
+            "id": "fb41e45a4f274d4f89eda43c98e1fa41"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "ALGERIA",
+            "currency_name": "Algerian dinar",
+            "currency_code": "DZD",
+            "id": "2d87806b747b48089a3bb7eba62c5c29"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "ANDORRA",
+            "currency_name": "Euro",
+            "currency_code": "EUR",
+            "id": "5ae7a977e01b4f4c98330fb950eb2d70"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "ANGOLA",
+            "currency_name": "Angolan kwanza",
+            "currency_code": "AOA",
+            "id": "3c51a2bae6134f1c994cce6526da67af"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "ANTIGUA AND BARBUDA",
+            "currency_name": "East Caribbean dollar",
+            "currency_code": "XCD",
+            "id": "33ff700f7bb74b75938eb4eaefae01fa"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "ARGENTINA",
+            "currency_name": "Argentine peso",
+            "currency_code": "ARS",
+            "id": "7d3794375d184923b38535e17edc9afb"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "ARMENIA",
+            "currency_name": "Armenian dram",
+            "currency_code": "AMD",
+            "id": "195813e8110e4507838855c07783011c"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "AUSTRALIA",
+            "currency_name": "Australian dollar",
+            "currency_code": "AUD",
+            "id": "c907c145c21646ad9c92a7abca5aee32"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "AUSTRIA",
+            "currency_name": "Euro",
+            "currency_code": "EUR",
+            "id": "85f952a570224d3aa557a4c8b4ff08b0"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "AZERBAIJAN",
+            "currency_name": "Azerbaijani manat",
+            "currency_code": "AZN",
+            "id": "5e72f0515d55494eac2374a6900a42d1"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "BAHAMAS",
+            "currency_name": "Bahamian dollar",
+            "currency_code": "BSD",
+            "id": "a996af39c8df4020ad0fecceb17f7588"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "BAHRAIN",
+            "currency_name": "Bahraini dinar",
+            "currency_code": "BHD",
+            "id": "3ba47aaca2524ec6a25ab38c7f567d76"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "BANGLADESH",
+            "currency_name": "Bangladeshi taka",
+            "currency_code": "BDT",
+            "id": "2ceb627ee37c4e45a477acae1e628014"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "BARBADOS",
+            "currency_name": "Barbadian dollar",
+            "currency_code": "BBD",
+            "id": "3ffdceb0c06e4affa3bbf14da3566bf4"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "BELARUS",
+            "currency_name": " Belarusian ruble",
+            "currency_code": "BYN",
+            "id": "7f214b0891c04cfa99d53eabfeddc0a4"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "BELGIUM",
+            "currency_name": "Euro",
+            "currency_code": "EUR",
+            "id": "f998a53d216f4e49a5b5efa98d0271cf"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "BELIZE",
+            "currency_name": "Belize dollar",
+            "currency_code": "BZD",
+            "id": "87c1bfd4886440f6979548f5b0d72b71"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "BENIN",
+            "currency_name": "West African CFA franc",
+            "currency_code": "XOF",
+            "id": "c32e7cd18d794e21b47f472fee696dd2"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "BHUTAN",
+            "currency_name": "Bhutanese ngultrum",
+            "currency_code": "BTN",
+            "id": "7cbf57b1298442a5a84cca4851f4d337"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "BOLIVIA",
+            "currency_name": "Bolivian boliviano",
+            "currency_code": "BOB",
+            "id": "4a6447c16c544136a1b903980fa0f932"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "BOSNIA AND HERZEGOVINA",
+            "currency_name": "Bosnia and Herzegovina convertible mark",
+            "currency_code": "BAM",
+            "id": "fe42b9da6f7f4054919f95817940e890"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "BOTSWANA",
+            "currency_name": "Botswana pula",
+            "currency_code": "BWP",
+            "id": "9bd31034347f42e8ba5d6b63ededccde"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "BRAZIL",
+            "currency_name": "Brazilian real",
+            "currency_code": "BRL",
+            "id": "1e6ed6626faf487bae8e08224b9d5be1"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "BRUNEI",
+            "currency_name": "Brunei dollar",
+            "currency_code": "BND",
+            "id": "e1b6a40f9976496090b8c37099887ee5"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "BULGARIA",
+            "currency_name": "Bulgarian lev",
+            "currency_code": "BGN",
+            "id": "4aa805068c4049b39f7bd78a1b031f82"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "BURKINA FASO",
+            "currency_name": "West African CFA franc",
+            "currency_code": "XOF",
+            "id": "0689c94bb45c4d1bb4714c831e2d7c19"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "BURUNDI",
+            "currency_name": "Burundian franc",
+            "currency_code": "BIF",
+            "id": "6ff0c1dec0984ae0be9ff9ac59f89cb4"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "CAMBODIA",
+            "currency_name": "Cambodian riel",
+            "currency_code": "KHR",
+            "id": "34925b85c23344eca6af7f32e497324a"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "CAMEROON",
+            "currency_name": "Central African CFA franc",
+            "currency_code": "XAF",
+            "id": "3290f7f4e6f44ec6838ee779ec8a7969"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "CANADA",
+            "currency_name": "Canadian dollar",
+            "currency_code": "CAD",
+            "id": "27312b27e4574d699df5fd0d4af226f3"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "CAPE VERDE",
+            "currency_name": "Cape Verdean escudo",
+            "currency_code": "CVE",
+            "id": "f523d4ae832d4cb1a6a20cea3af51634"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "CENTRAL AFRICAN REPUBLIC",
+            "currency_name": "Central African CFA franc",
+            "currency_code": "XAF",
+            "id": "bc48ad47409445238dd4574835f164fa"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "CHAD",
+            "currency_name": "Central African CFA franc",
+            "currency_code": "XAF",
+            "id": "db4fa196b9b74edea185547dc72961ef"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "CHILE",
+            "currency_name": "Chilean peso",
+            "currency_code": "CLP",
+            "id": "f241e641d16b44b1969dab92015b8ec0"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "CHINA",
+            "currency_name": "Chinese yuan",
+            "currency_code": "CNY",
+            "id": "204b896e2d244b4f9abd07d8dd8008fc"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "COLOMBIA",
+            "currency_name": "Colombian peso",
+            "currency_code": "COP",
+            "id": "2c31b40f3f11492ea885b631b59d82aa"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "COMOROS",
+            "currency_name": "Comorian franc",
+            "currency_code": "KMF",
+            "id": "fb104a44ad364713bf061b39773355f7"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "COSTA RICA",
+            "currency_name": "Costa Rican colón",
+            "currency_code": "CRC",
+            "id": "fce6fcb547134b7baf17bd0a64e8531f"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "CROATIA",
+            "currency_name": "Croatian kuna",
+            "currency_code": "HRK",
+            "id": "8de28cd7eff64d3cb826a55c037468ce"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "CUBA",
+            "currency_name": "Cuban peso",
+            "currency_code": "CUP",
+            "id": "0a7316180d1a4c0d9f9f89999bd2cac0"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "CYPRUS",
+            "currency_name": "Euro",
+            "currency_code": "EUR",
+            "id": "8d4e43cf12904330b3e0e0249c6ab5ae"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "CZECH REPUBLIC",
+            "currency_name": "Czech koruna",
+            "currency_code": "CZK",
+            "id": "5d5983f101a347459670b8e437f9d6b9"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "DEMOCRATIC REPUBLIC OF CONGO",
+            "currency_name": "Congolese franc",
+            "currency_code": "CDF",
+            "id": "3b50490225464ca280c3a487c53bf394"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "DENMARK",
+            "currency_name": "Danish krone",
+            "currency_code": "DKK",
+            "id": "11c314b19a3b48a0be8afd7e87833dd8"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "DJIBOUTI",
+            "currency_name": "Djiboutian franc",
+            "currency_code": "DJF",
+            "id": "781b829a2dc84545948a453e456a7bec"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "DOMINICA",
+            "currency_name": "East Caribbean dollar",
+            "currency_code": "XCD",
+            "id": "7532815235004b8b8ef45eef2a1dbd0f"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "DOMINICAN REPUBLIC",
+            "currency_name": "Dominican peso",
+            "currency_code": "DOP",
+            "id": "c9377cccdd0948d6a3ffffae4f6a9a80"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "EAST TIMOR",
+            "currency_name": "United States dollar",
+            "currency_code": "USD",
+            "id": "a64adcc90d044bf9968d2ce15b99e0f4"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "ECUADOR",
+            "currency_name": "United States dollar",
+            "currency_code": "USD",
+            "id": "d0f3b5d7bc134866bcc6854e216ed1d7"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "EGYPT",
+            "currency_name": "Egyptian pound",
+            "currency_code": "EGP",
+            "id": "ca81a9ca9b794f5fa50dcc3242f82a83"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "EL SALVADOR",
+            "currency_name": "United States dollar",
+            "currency_code": "USD",
+            "id": "0e39f2cbcc38481bb71cc6ad48514117"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "EQUATORIAL GUINEA",
+            "currency_name": "Central African CFA franc",
+            "currency_code": "XAF",
+            "id": "4d167b95b8cf4aa0b914107441cb5d84"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "ERITREA",
+            "currency_name": "Eritrean nakfa",
+            "currency_code": "ERN",
+            "id": "2a615d3dd7b64cd09594c2f1c912053c"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "ESTONIA",
+            "currency_name": "Euro",
+            "currency_code": "EUR",
+            "id": "a3fe9d8b8c904af8b6f6262dc1842e5f"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "ESWATINI",
+            "currency_name": "Swazi lilangeni",
+            "currency_code": "SZL",
+            "id": "9406ad995a264c5f889da0e66fb9cbc0"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "ETHIOPIA",
+            "currency_name": "Ethiopian birr",
+            "currency_code": "ETB",
+            "id": "582579de420d483698da2d173fa6fc65"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "FIJI",
+            "currency_name": "Fijian dollar",
+            "currency_code": "FJD",
+            "id": "47cec96b527a490ba06061b315a9f6af"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "FINLAND",
+            "currency_name": "Euro",
+            "currency_code": "EUR",
+            "id": "ef770628d16848b7ba71600db06d586b"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "FRANCE",
+            "currency_name": "Euro",
+            "currency_code": "EUR",
+            "id": "f713ebd2869240b78f6062ce45094d47"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "GABON",
+            "currency_name": "Central African CFA franc",
+            "currency_code": "XAF",
+            "id": "5c498a03d3de47bf97554cf466b3be5a"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "GAMBIA",
+            "currency_name": "Gambian dalasi",
+            "currency_code": "GMD",
+            "id": "7c3990de181a4712aed2268a3893787b"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "GEORGIA",
+            "currency_name": "Georgian lari",
+            "currency_code": "GEL",
+            "id": "eef8418045d145c696a7030b26044aa8"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "GERMANY",
+            "currency_name": "Euro",
+            "currency_code": "EUR",
+            "id": "088412adf63e441faf5fc4f6b6b922a9"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "GHANA",
+            "currency_name": "Ghanaian cedi",
+            "currency_code": "GHS",
+            "id": "10072cfd5e284d3fac388d49ae10d091"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "GREECE",
+            "currency_name": "Euro",
+            "currency_code": "EUR",
+            "id": "c766a958c8f84f8394f0b3c34d309fd7"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "GRENADA",
+            "currency_name": "East Caribbean dollar",
+            "currency_code": "XCD",
+            "id": "5b160271e2ad4d69b9cc6ce8b89edbed"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "GUATEMALA",
+            "currency_name": "Guatemalan quetzal",
+            "currency_code": "GTQ",
+            "id": "35730d5f3f03452d9421e409df9c8cda"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "GUINEA",
+            "currency_name": "Guinean franc",
+            "currency_code": "GNF",
+            "id": "01ede9f594ba4ed199269db9c5a40685"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "GUINEA-BISSAU",
+            "currency_name": "West African CFA franc",
+            "currency_code": "XOF",
+            "id": "8347db678bd540569f317f46b4dd16a7"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "GUYANA",
+            "currency_name": "Guyanese dollar",
+            "currency_code": "GYD",
+            "id": "e6228ac9e5594b848e828985322d01ca"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "HAITI",
+            "currency_name": "Haitian gourde",
+            "currency_code": "HTG",
+            "id": "a1d4173f3bc746edabf66879a44fd8e6"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "HONDURAS",
+            "currency_name": "Honduran lempira",
+            "currency_code": "HNL",
+            "id": "91498deb692341af9d20b3728ae2d52e"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "HUNGARY",
+            "currency_name": "Hungarian forint",
+            "currency_code": "HUF",
+            "id": "a5dc68ec3e724309b3e8c666641636d4"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "ICELAND",
+            "currency_name": "Icelandic króna",
+            "currency_code": "ISK",
+            "id": "fa38c2ad88c44f53a01b399a9c307a61"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "INDIA",
+            "currency_name": "Indian rupee",
+            "currency_code": "INR",
+            "id": "8a0220f8845d4f8e8a60d9cf673d9ffb"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "INDONESIA",
+            "currency_name": "Indonesian rupiah",
+            "currency_code": "IDR",
+            "id": "49ffdd5d0e5d4bd5b88e3d0b54168702"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "IRAN",
+            "currency_name": "Iranian rial",
+            "currency_code": "IRR",
+            "id": "78fc1254966746c59c96a7a21403ede0"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "IRAQ",
+            "currency_name": "Iraqi dinar",
+            "currency_code": "IQD",
+            "id": "c4b29b42b11745288206b5553eb72d77"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "IRELAND",
+            "currency_name": "Euro",
+            "currency_code": "EUR",
+            "id": "f61726fc91304d8f92b69e131661880e"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "ISRAEL",
+            "currency_name": "Israeli new shekel",
+            "currency_code": "ILS",
+            "id": "b99fcdfc5b7847e1bd9d0a9c0992fdbe"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "ITALY",
+            "currency_name": "Euro",
+            "currency_code": "EUR",
+            "id": "f8e89860cae14d02a81027a2a7e23287"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "IVORY COAST",
+            "currency_name": "West African CFA franc",
+            "currency_code": "XOF",
+            "id": "d217527f15744a5fb48d3595066da460"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "JAMAICA",
+            "currency_name": "Jamaican dollar",
+            "currency_code": "JMD",
+            "id": "3c4287d1c2d242759d22cabdbc5ba54d"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "JAPAN",
+            "currency_name": "Japanese yen",
+            "currency_code": "JPY",
+            "id": "2459c584202f4913bdb98d53d51ab47f"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "JORDAN",
+            "currency_name": "Jordanian dinar",
+            "currency_code": "JOD",
+            "id": "6c616dd1389c41f5b79d31d4d9730e84"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "KAZAKHSTAN",
+            "currency_name": "Kazakhstani tenge",
+            "currency_code": "KZT",
+            "id": "63734b7ce2a74ef2b12a38b6e3c6ba18"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "KENYA",
+            "currency_name": "Kenyan shilling",
+            "currency_code": "KES",
+            "id": "7315e9bcfed14329944ee94ed408a307"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "KIRIBATI",
+            "currency_name": "Australian dollar",
+            "currency_code": "AUD",
+            "id": "4072baa0d3c24aa7a1c2be726a6ed30e"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "KOREA, NORTH",
+            "currency_name": "North Korean won",
+            "currency_code": "KPW",
+            "id": "b1c27f7b87804da7839087be89f27862"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "KOREA, SOUTH",
+            "currency_name": "South Korean won",
+            "currency_code": "KRW",
+            "id": "e3494c1c62da472dbbfc8582e8d0fb8e"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "KOSOVO",
+            "currency_name": "Euro",
+            "currency_code": "EUR",
+            "id": "9229c4127ece475cb15643952ccf76ad"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "KUWAIT",
+            "currency_name": "Kuwaiti dinar",
+            "currency_code": "KWD",
+            "id": "468e51de725a44a9a8af26969f600b78"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "KYRGYZSTAN",
+            "currency_name": "Kyrgyzstani som",
+            "currency_code": "KGS",
+            "id": "88bdf985e4ad474a9db67fc687125c2b"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "LAOS",
+            "currency_name": "Lao kip",
+            "currency_code": "LAK",
+            "id": "67f561d50f194e86b615ceea0fa5e163"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "LATVIA",
+            "currency_name": "Euro",
+            "currency_code": "EUR",
+            "id": "d5f6d8878f1443329b758fbce30b55e9"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "LEBANON",
+            "currency_name": "Lebanese pound",
+            "currency_code": "LBP",
+            "id": "de0b0dc492574cd1bca0ca7abeabe4dc"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "LESOTHO",
+            "currency_name": "Lesotho loti",
+            "currency_code": "LSL",
+            "id": "4a49e778e89f4d81bf1b2e6683e99149"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "LIBERIA",
+            "currency_name": "Liberian dollar",
+            "currency_code": "LRD",
+            "id": "6f3ecf0503d1464ba6cfab211dd9a800"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "LIBYA",
+            "currency_name": "Libyan dinar",
+            "currency_code": "LYD",
+            "id": "8e380f3e832a495cbf8701c9390cbaed"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "LIECHTENSTEIN",
+            "currency_name": "Swiss franc",
+            "currency_code": "CHF",
+            "id": "17228647d5194376ac3e53b18717c0ef"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "LITHUANIA",
+            "currency_name": "Euro",
+            "currency_code": "EUR",
+            "id": "45f2955db6824b38a1638baebfeeb1a8"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "LUXEMBOURG",
+            "currency_name": "Euro",
+            "currency_code": "EUR",
+            "id": "5be491a4a3714788a3c258f4f47767aa"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "MADAGASCAR",
+            "currency_name": "Malagasy ariary",
+            "currency_code": "MGA",
+            "id": "0dd3e10a8c614a9fa318835d7287b599"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "MALAWI",
+            "currency_name": "Malawian kwacha",
+            "currency_code": "MWK",
+            "id": "90613a1b6a504f599d3a127e45c1f5a0"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "MALAYSIA",
+            "currency_name": "Malaysian ringgit",
+            "currency_code": "MYR",
+            "id": "87a81b948eff4440af0639703c3dc22f"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "MALDIVES",
+            "currency_name": "Maldivian rufiyaa",
+            "currency_code": "MVR",
+            "id": "d498a42e5d8c49c6af6c1d021deba044"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "MALI",
+            "currency_name": "West African CFA franc",
+            "currency_code": "XOF",
+            "id": "dce54fb8ddcb4ae5ac69932f947d78fd"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "MALTA",
+            "currency_name": "Euro",
+            "currency_code": "EUR",
+            "id": "a83cc8d4f03a4c2f94428b23f5024b99"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "MARSHALL ISLANDS",
+            "currency_name": "United States dollar",
+            "currency_code": "USD",
+            "id": "b5c830d4846b4b3dbb224cafb5a5fb8f"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "MAURITANIA",
+            "currency_name": "Mauritanian ouguiya",
+            "currency_code": "MRO",
+            "id": "5f46c7affb174025b18e668e30e0e57c"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "MAURITIUS",
+            "currency_name": "Mauritian rupee",
+            "currency_code": "MUR",
+            "id": "2edd4ec89964473b9fad4261af13d635"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "MEXICO",
+            "currency_name": "Mexican peso",
+            "currency_code": "MXN",
+            "id": "3dbf48eaf51f4ae0b245c68ae1341552"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "MICRONESIA",
+            "currency_name": "United States dollar",
+            "currency_code": "USD",
+            "id": "d90c551342a64831927d8f4884a7783a"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "MOLDOVA",
+            "currency_name": "Moldovan leu",
+            "currency_code": "MDL",
+            "id": "fbbe19f6384c4d27af90a910496f1b7c"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "MONACO",
+            "currency_name": "Euro",
+            "currency_code": "EUR",
+            "id": "831d02a381cf4e4982a6cfe1a7e58dfc"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "MONGOLIA",
+            "currency_name": "Mongolian tugrik",
+            "currency_code": "MNT",
+            "id": "e4931b1ea36045fda3bf2174c0a2d2f1"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "MONTENEGRO",
+            "currency_name": "Euro",
+            "currency_code": "EUR",
+            "id": "aeebda26586846708d307900aae46d66"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "MOROCCO",
+            "currency_name": "Moroccan dirham",
+            "currency_code": "MAD",
+            "id": "0647f719c4fc4a3691a0b2f431bd0606"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "MOZAMBIQUE",
+            "currency_name": "Mozambican metical",
+            "currency_code": "MZN",
+            "id": "6e8525fdff31423bae6febd7d99f3c87"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "MYANMAR",
+            "currency_name": "Burmese kyat",
+            "currency_code": "MMK",
+            "id": "0cf025bf3a674894bd9bb09699e00297"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "NAMIBIA",
+            "currency_name": "Namibian dollar",
+            "currency_code": "NAD",
+            "id": "e4c0453fc4b0417284d4ba8aa43fe908"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "NAURU",
+            "currency_name": "Australian dollar",
+            "currency_code": "AUD",
+            "id": "a47e2bae6f734850bec1c054fdf2234c"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "NEPAL",
+            "currency_name": "Nepalese rupee",
+            "currency_code": "NPR",
+            "id": "2869437d8f9b46cd88195ebdcc11cde1"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "NETHERLANDS",
+            "currency_name": "Euro",
+            "currency_code": "EUR",
+            "id": "4dec2a07a69c435ca0084345f349a739"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "NEW ZEALAND",
+            "currency_name": "New Zealand dollar",
+            "currency_code": "NZD",
+            "id": "77aa0a4a45124e0ea344c89084713d6f"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "NICARAGUA",
+            "currency_name": "Nicaraguan córdoba",
+            "currency_code": "NIO",
+            "id": "de47e23670044da7ba0e14fbdf46ec7f"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "NIGER",
+            "currency_name": "West African CFA franc",
+            "currency_code": "XOF",
+            "id": "6f366af98cc740a0afe4a8edee19c9e0"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "NIGERIA",
+            "currency_name": "Nigerian naira",
+            "currency_code": "NGN",
+            "id": "ddb53c9d8f124386911a31caa55cbb83"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "NORTH MACEDONIA",
+            "currency_name": "Macedonian denar",
+            "currency_code": "MKD",
+            "id": "9ee8d205f6f042299b631ebd43531f6d"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "NORWAY",
+            "currency_name": "Norwegian krone",
+            "currency_code": "NOK",
+            "id": "2eda04a928804d59aac9cc46b97f5d93"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "OMAN",
+            "currency_name": "Omani rial",
+            "currency_code": "OMR",
+            "id": "06b5e4498e804bfd9f30f78e35c2aa63"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "PAKISTAN",
+            "currency_name": "Pakistani rupee",
+            "currency_code": "PKR",
+            "id": "29e45845c9204dbd8b2e9856b9cb7bbd"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "PALAU",
+            "currency_name": "United States dollar",
+            "currency_code": "USD",
+            "id": "c51a1aae2d8c4df280a6e613818467cd"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "PALESTINE",
+            "currency_name": "Israeli new shekel",
+            "currency_code": "ILS",
+            "id": "359059f4abfe438d985245a3be015fdc"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "PANAMA",
+            "currency_name": "Panamanian balboa",
+            "currency_code": "PAB",
+            "id": "8984753baac24d6e8d1ab8f65253ddeb"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "PAPUA NEW GUINEA",
+            "currency_name": "Papua New Guinean kina",
+            "currency_code": "PGK",
+            "id": "be5adaef4add4f6e9ab43b33d3cd476f"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "PARAGUAY",
+            "currency_name": "Paraguayan guarani",
+            "currency_code": "PYG",
+            "id": "2d3ffd18956645efba7eea67f3c82c61"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "PERU",
+            "currency_name": "Peruvian sol",
+            "currency_code": "PEN",
+            "id": "c53914670eda4303b968ed8f809c9360"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "PHILIPPINES",
+            "currency_name": "Philippine peso",
+            "currency_code": "PHP",
+            "id": "b9d6718c368b49d2af9147c51b3c4b7c"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "POLAND",
+            "currency_name": "Polish zloty",
+            "currency_code": "PLN",
+            "id": "def84c6c28b6478db30963729f859c37"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "PORTUGAL",
+            "currency_name": "Euro",
+            "currency_code": "EUR",
+            "id": "2c90744c473e41b0ab977cd8cd173cf1"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "QATAR",
+            "currency_name": "Qatari riyal",
+            "currency_code": "QAR",
+            "id": "c1a46df988994fc4995ded0aa71bc745"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "REPUBLIC OF THE CONGO",
+            "currency_name": "Central African CFA franc",
+            "currency_code": "XAF",
+            "id": "a3365ee2008247e99731fbc14377e10b"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "ROMANIA",
+            "currency_name": "Romanian leu",
+            "currency_code": "RON",
+            "id": "b156b02f2db54ff5951147c9feae3332"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "RUSSIA",
+            "currency_name": "Russian ruble",
+            "currency_code": "RUB",
+            "id": "12c61a44c2854317ac826a9600d5a8c1"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "RWANDA",
+            "currency_name": "Rwandan franc",
+            "currency_code": "RWF",
+            "id": "9c65a5bbee4c4035a254e021fe3dfe6e"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "SAINT KITTS AND NEVIS",
+            "currency_name": "East Caribbean dollar",
+            "currency_code": "XCD",
+            "id": "9a9c804ef26143998c476edbf0d9f8b3"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "SAINT LUCIA",
+            "currency_name": "East Caribbean dollar",
+            "currency_code": "XCD",
+            "id": "3dfda2af667f4e95ad1e8e9deaf435ce"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "SAINT VINCENT AND THE GRENADINES",
+            "currency_name": "East Caribbean dollar",
+            "currency_code": "XCD",
+            "id": "3e0d966123f04351a4c17424803467ca"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "SAMOA",
+            "currency_name": "Samoan tala",
+            "currency_code": "WST",
+            "id": "3ddc273e705446259580cd6166212d9f"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "SAN MARINO",
+            "currency_name": "Euro",
+            "currency_code": "EUR",
+            "id": "99dcd809a93041ceab00e5e89a30b3da"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "São Tomé and Príncipe",
+            "currency_name": "São Tomé and Príncipe dobra",
+            "currency_code": "STD",
+            "id": "d8bcc0906afc47efa29a1ad9886234d3"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "SAUDI ARABIA",
+            "currency_name": "Saudi riyal",
+            "currency_code": "SAR",
+            "id": "7b00b23ebe6c449ba3eb1aa6640b30d1"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "SENEGAL",
+            "currency_name": "West African CFA franc",
+            "currency_code": "XOF",
+            "id": "ce0959c632eb420485f885a55f432adb"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "SERBIA",
+            "currency_name": "Serbian dinar",
+            "currency_code": "RSD",
+            "id": "b02abc188993419fb41d6393258fd258"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "SEYCHELLES",
+            "currency_name": "Seychellois rupee",
+            "currency_code": "SCR",
+            "id": "3cf623d63c894d68a7635904c993759d"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "SIERRA LEONE",
+            "currency_name": "Sierra Leonean leone",
+            "currency_code": "SLL",
+            "id": "95def23839dd492a8c8e26ccaf17d511"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "SINGAPORE",
+            "currency_name": "Singapore dollar",
+            "currency_code": "SGD",
+            "id": "b7cabc2221a94a1dbfc1644dcbd341cc"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "SLOVAKIA",
+            "currency_name": "Euro",
+            "currency_code": "EUR",
+            "id": "a66e4175622744fcb0fc05b591741f63"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "SLOVENIA",
+            "currency_name": "Euro",
+            "currency_code": "EUR",
+            "id": "3fff8c5fb7724b20841a9ab50b43408e"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "SOLOMON ISLANDS",
+            "currency_name": "Solomon Islands dollar",
+            "currency_code": "SBD",
+            "id": "3447ff5933e2432393624215ed42acbd"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "SOMALIA",
+            "currency_name": "Somali shilling",
+            "currency_code": "SOS",
+            "id": "582b875a11524f3ab125ea3b94cae02d"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "SOUTH AFRICA",
+            "currency_name": "South African rand",
+            "currency_code": "ZAR",
+            "id": "8cbdd80590ea4ecba52d2b1e0cb17894"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "SOUTH SUDAN",
+            "currency_name": "South Sudanese pound",
+            "currency_code": "SSP",
+            "id": "5413e51721854d088701046826cbd16a"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "SPAIN",
+            "currency_name": "Euro",
+            "currency_code": "EUR",
+            "id": "e7a84f734af047bcb09702dbdeefe132"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "SRI LANKA",
+            "currency_name": "Sri Lankan rupee",
+            "currency_code": "LKR",
+            "id": "a930b33456434606b272eb563baaae9c"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "SUDAN",
+            "currency_name": "Sudanese pound",
+            "currency_code": "SDG",
+            "id": "c2457324e7ef4b5e9a856e92168e2ad6"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "SURINAME",
+            "currency_name": "Surinamese dollar",
+            "currency_code": "SRD",
+            "id": "b12358ef276347a781205b55fbbf74e8"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "SWEDEN",
+            "currency_name": "Swedish krona",
+            "currency_code": "SEK",
+            "id": "4d74b80d660a4e7caa10ce5360fc4279"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "SWITZERLAND",
+            "currency_name": "Swiss franc",
+            "currency_code": "CHF",
+            "id": "94aec49ea0334c86b721ef22e8724d45"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "SYRIA",
+            "currency_name": "Syrian pound",
+            "currency_code": "SYP",
+            "id": "be17bb83f6ba4c76a376a91c3948a6e9"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "TAIWAN",
+            "currency_name": "New Taiwan dollar",
+            "currency_code": "TWD",
+            "id": "58c798ad99cf4835a801ba4d7d61b06e"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "TAJIKISTAN",
+            "currency_name": "Tajikistani somoni",
+            "currency_code": "TJS",
+            "id": "967ef6fb877543c6a772aa42a5662864"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "TANZANIA",
+            "currency_name": "Tanzanian shilling",
+            "currency_code": "TZS",
+            "id": "5dfdd1dd691b4b4db9fe799f9192b9a2"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "THAILAND",
+            "currency_name": "Thai baht",
+            "currency_code": "THB",
+            "id": "716fd29e5a8a478a81bfc282e6de1552"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "TOGO",
+            "currency_name": "West African CFA franc",
+            "currency_code": "XOF",
+            "id": "c44203dca0df42ff9cf2ae893a1cd323"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "TONGA",
+            "currency_name":"Paʻanga",
+            "currency_code": "TOP",
+            "id": "4674a26bcb974588a3aff6b3863cd78a"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "TRINIDAD AND TOBAGO",
+            "currency_name": "Trinidad and Tobago dollar",
+            "currency_code": "TTD",
+            "id": "549a8d0adb1e4694aa4824f8b2d9ae73"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "TUNISIA",
+            "currency_name": "Tunisian dinar",
+            "currency_code": "TND",
+            "id": "c67e5348e7c24a059bd32d467dbc3258"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "TURKEY",
+            "currency_name": "Turkish lira",
+            "currency_code": "TRY",
+            "id": "cec56fe4633b431e8e7b451dca686f2d"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "TURKMENISTAN",
+            "currency_name": "Turkmenistan manat",
+            "currency_code": "TMT",
+            "id": "634b745b6a5d4ad29f1cccc8c4aa6acd"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "TUVALU",
+            "currency_name": "Australian dollar",
+            "currency_code": "AUD",
+            "id": "d937ba6f2db14c58837bc10a1ee4cb82"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "UGANDA",
+            "currency_name": "Ugandan shilling",
+            "currency_code": "UGX",
+            "id": "9851ec0435804ba490a5bb07f34b4a1a"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "UKRAINE",
+            "currency_name": "Ukrainian hryvnia",
+            "currency_code": "UAH",
+            "id": "e9b9c1fdaa9b4fffa2b18bf6b0548595"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "UNITED ARAB EMIRATES",
+            "currency_name": "United Arab Emirates dirham",
+            "currency_code": "AED",
+            "id": "8ff9b2b6865f463187069c191b36a406"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "UNITED KINGDOM",
+            "currency_name": "British pound",
+            "currency_code": "GBP",
+            "id": "f470d311c2db4843b970af0013f83a42"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "UNITED STATES",
+            "currency_name": "United States dollar",
+            "currency_code": "USD",
+            "id": "da77e5f03e6a49b086dab26a5c2ffab0"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "URUGUAY",
+            "currency_name": "Uruguayan peso",
+            "currency_code": "UYU",
+            "id": "181fd04d47ee4c1cb571db70584bbb8d"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "UZBEKISTAN",
+            "currency_name": "Uzbekistani som",
+            "currency_code": "UZS",
+            "id": "b3ebd3ed44a14c1baf6d51cd1277129b"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "VANUATU",
+            "currency_name": "Vanuatu vatu",
+            "currency_code": "VUV",
+            "id": "a152b67a73a34d8b944c8cf1380d4841"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "VATICAN CITY",
+            "currency_name": "Euro",
+            "currency_code": "EUR",
+            "id": "fc0004faf26344df91560901b22eed4d"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "VENEZUELA",
+            "currency_name": "Venezuelan bolívar",
+            "currency_code": "VEF",
+            "id": "31056af5db914018a56f99d612582cc6"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "VIETNAM",
+            "currency_name": "Vietnamese dong",
+            "currency_code": "VND",
+            "id": "3cbd030dd65940cf8da90bff4ef572a0"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "YEMEN",
+            "currency_name": "Yemeni rial",
+            "currency_code": "YER",
+            "id": "96935abaa349498c8cc9be5d87bef8a7"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "ZAMBIA",
+            "currency_name": "Zambian kwacha",
+            "currency_code": "ZMW",
+            "id": "36ef9d00372b492783585ab67a6df8a8"
+        }
+    },
+    {
+        "model": "entities.country",
+        "fields": {
+            "name": "ZIMBABWE",
+            "currency_name": "United States dollar",
+            "currency_code": "USD",
+            "id": "eaa0e9c1bbac4a85a957b7a301dbb3ef"
+        }
+    }
+]
